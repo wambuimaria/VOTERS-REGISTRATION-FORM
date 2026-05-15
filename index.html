@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOTERS REGISTRATION FORM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <form>
+        <h1>VOTERS REGISTRATION FORM</h1>
+        <P>Fill out the form carefully for Registration</P>
+        <div class="section">
+            <label for="your name">Indicate your full name</label>
+            <input type="text" id="First name" name="First Name">
+            <label for="email"> Your Email Adress</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="0700000000">
+        </div>
+
+        <div class="section">
+            <label for="gender">Gender</label><br>
+            <input type="radio" id="male"  name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+
+        </div>
+        <div class="section">
+            <label for="skills">Skills</label><br>
+            <div class="options">
+                <input type="checkbox" id="html" name="skils" value="html">
+                <label for="html">HTML</label>
+                <input type="checkbox" id="CSS" name="skills" value="css">
+                <label for="css">CSS</label>
+                <input type="checkbox" id="js" name="skills" value="JS">
+                <label for="js">Java Script</label>
+                <input type="checkbox" id="python" name="skills" value="python">
+                <label for="python">Python</label>
+                <input type="checkbox" id="cybersecurity" name="skills" value="cybersecurity">
+                <label for="cybersecurity">Cyber Security</label>
+            </div>
+            
+
+            <div class="section">
+                <label for="country">Country</label>
+                <select id="country" name="country">
+                    <option value="country">Select Country</option>
+                    <option value="option1">Kenya</option>
+                    <option value="option2">Uganda</option>
+                    <option value="option3">Tanzania</option>
+                    <option value="option4">Nigeria</option>
+                    <option value="option5">USA</option>
+                    <option value="option6">UK</option>
+                </select>
+            </div>
+            <div class="section">
+                <label for="county">County</label>
+                <select id="county" name="county">
+                    <option value="option1">Mombasa</option>
+                    <option value="option2">Nairobi</option>
+                    <option value="option3">Kwale</option>
+                    <option value="option4">Kilifi</option>
+                    <option value="option5">Tana River</option>
+                    <option value="option6">Taita Taveta</option>
+                    <option value="option7">Lamu</option>
+                </select>
+            </div>
+        
+        <div class="section">
+            <label for="county">County and Sub-county</label>
+            <select id="county" name="county">
+                <option value="select your location">Select Your Location</option>
+
+                <optgroup label="Mombasa County">
+                    <option value="changamwe">Changamwe</option>
+                    <option value="jomvu">Jomvu</option>
+                    <option value="kisauni">Kisauni</option>
+                    <option value="nyali">Nyali</option>
+                    <option value="likoni">Likoni</option>
+                    <option value="mvita">Mvita</option>
+                </optgroup>
+                <optgroup label="Nairobi County">
+                    <option value="dagoretti">Dagoretti</option>
+                    <option value="kasarani">Kasarani</option>
+                    <option value="kibra">Kibra</option>
+                    <option value="westlands">Westlands</option>
+                    <option value="makadara">Makadara</option>
+                </optgroup>
+                <optgroup label="Kwale County">
+                    <option value="msambweni">Msambweni</option>
+                    <option value="matuga">Matuga</option>
+                    <option value="lungalunga">Lungalunga</option>
+                    <option value="kinango">Kinango</option>
+                </optgroup>
+                <optgroup label="Kilifi County">
+                    <option value="bahari">Bahari</option>
+                    <option value="kaloleni">Kaloleni</option>
+                    <option value="magarini">Magarini</option>
+                    <option value="malindi">Malindi</option>
+                </optgroup>
+                <optgroup label="Tana River County">
+                    <option value="bura">Bura</option>
+                    <option value="galole">Galole</option>
+                    <option value="delta">Delta</option>
+                </optgroup>
+                <optgroup label="Lamu county">
+                    <option value="lamu east">Lamu East</option>
+                    <option value="lamuwest">Lamu West</option>
+                </optgroup>
+                <optgroup label="Taita Taveta County">
+                    <option value="mwatate">Mwatate</option>
+                    <option value="taveta">Taveta</option>
+                    <option value="voi">Voi</option>
+                    <option value="wundanyi">Wundanyi</option>
+                </optgroup>
+            </select>
+        </div>
+        <div class="section">
+            <label for="message">Message Box</label>
+            <textarea id="message" name="message" placeholder="Tell us something"></textarea>
+        </div>
+        <div class="form footer">
+            <button type="submit" class="submit btn">Submit</button>
+        </div>
+    </form>
+</div>
+</body>
+</html>

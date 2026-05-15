@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(157, 196, 157);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    min-height: 100vh;
+}
+form{
+    background-color: rgb(92, 247, 92);
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px black;
+}
+.form header{
+    text-align: center;
+    margin-bottom: 35px;
+}
+.form header h1{
+    font-size: 26px;
+    color: blue;
+}
+.form header p{
+    font-size: 14px;
+    color: sandybrown;
+    margin-top: 5px;
+}
+
+.section{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 22px;
+    width: 100%;
+}
+.section label{
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: yellowgreen;
+}
+.section textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px seagreen;
+    border-radius: 4px;
+    font-size: 15px;
+}
+.section textarea:focus{
+    border-color: black;
+    outline: none;
+    box-shadow: 0 0 5px gold;
+}
+.options-group{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.options-group input[type="radio"],
+.options-group input[type="checkbox"]{
+    margin-right: 8px;
+    margin-bottom: 3px;
+}
+textarea#message{
+    resize: vertical;
+    min-height: 120px;
+}
+.form footer{
+    text-align: center;
+    margin-top: 30px;
+}
+.submit button{
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+
+
+
+
